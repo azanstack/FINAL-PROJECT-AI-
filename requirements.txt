@@ -1,0 +1,5 @@
+flask
+flask-login
+flask-sqlalchemy
+reportlab<4.1; python_version < "3.9"
+reportlab; python_version >= "3.9"
